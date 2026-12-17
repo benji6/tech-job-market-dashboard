@@ -19990,5 +19990,61 @@
     "countryName": "United Kingdom",
     "postingType": "TOTAL",
     "value": 70.75
+  },
+  {
+    "__typename": "HiringLabNationalPosting",
+    "dateString": "2026-12-05",
+    "countryCode": "GB",
+    "countryName": "United Kingdom",
+    "postingType": "TOTAL",
+    "value": 70.35
+  },
+  {
+    "__typename": "HiringLabNationalPosting",
+    "dateString": "2026-12-06",
+    "countryCode": "GB",
+    "countryName": "United Kingdom",
+    "postingType": "TOTAL",
+    "value": 69.97
+  },
+  {
+    "__typename": "HiringLabNationalPosting",
+    "dateString": "2026-12-07",
+    "countryCode": "GB",
+    "countryName": "United Kingdom",
+    "postingType": "TOTAL",
+    "value": 69.8
+  },
+  {
+    "__typename": "HiringLabNationalPosting",
+    "dateString": "2026-12-08",
+    "countryCode": "GB",
+    "countryName": "United Kingdom",
+    "postingType": "TOTAL",
+    "value": 69.7
+  },
+  {
+    "__typename": "HiringLabNationalPosting",
+    "dateString": "2026-12-09",
+    "countryCode": "GB",
+    "countryName": "United Kingdom",
+    "postingType": "TOTAL",
+    "value": 69.7
+  },
+  {
+    "__typename": "HiringLabNationalPosting",
+    "dateString": "2026-12-10",
+    "countryCode": "GB",
+    "countryName": "United Kingdom",
+    "postingType": "TOTAL",
+    "value": 69.65
+  },
+  {
+    "__typename": "HiringLabNationalPosting",
+    "dateString": "2026-12-11",
+    "countryCode": "GB",
+    "countryName": "United Kingdom",
+    "postingType": "TOTAL",
+    "value": 69.56
   }
 ]
